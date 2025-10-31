@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leetcode Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Roboto, sans-serif;
+      background-color: #f9f9ff;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 40px;
+      background-color: white;
+      border-bottom: 2px solid #e6e6fa;
+      position: sticky;
+      top: 0;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      width: 25px;
+      height: 25px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      margin: 0 8px;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #f39c12;
+    }
+
+    .dropdown::after {
+      content: " ▼";
+      font-size: 10px;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .icon {
+      font-size: 18px;
+      cursor: pointer;
+      color: #777;
+    }
+
+    .premium-btn {
+      padding: 5px 12px;
+      background-color: #fff5e6;
+      color: #f39c12;
+      border: 1px solid #ffe0b3;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .premium-btn:hover {
+      background-color: #ffe0b3;
+    }
+
+    .banner {
+    height: 252px;
+    background: linear-gradient(135deg, #7b5de7, #a06fff);
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    color: #fff;
+  }
+
+  .back {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    font-size: 14px;
+    color: #fff;
+    opacity: 0.8;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+  }
+  .back:hover {
+    opacity: 1;
+  }
+
+  .favorite {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: #fcd34d;
+    color: white;
+    border-radius: 20px;
+    padding: 5px 15px;
+    font-weight: bold;
+    font-size: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  .content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .content h4 {
+    font-size: 16px;
+    margin: 0;
+    opacity: 0.85;
+  }
+
+  .content h1 {
+    font-size: 26px;
+    margin: 10px 0 0 0;
+    font-weight: 600;
+  }
+
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <img src="https://leetcode.com/favicon.ico" alt="logo" class="logo" />
+      <nav class="nav-links">
+        <a href="#">Explore</a>
+        <a href="#">Problems</a>
+        <a href="#">Contest</a>
+        <a href="#">Discuss</a>
+        <a href="#" class="dropdown">Interview</a>
+        <a href="#" class="dropdown" style="color: #f39c12;">Store</a>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <span class="icon">🔔</span>
+      <span class="icon">🔥</span>
+      <span class="icon">👤</span>
+      <button class="premium-btn">Premium</button>
+    </div>
+  </header>
+  <div class="banner">
+    <div class="back">← Back to Explore</div>
+    <div class="favorite">★ Favorite</div>
+    <div class="content">
+      <h4>LeetCode's Interview Crash Course</h4>
+      <h1>Data Structures and Algorithms</h1>
+    </div>
+  </div>
+</body>
+</html>
